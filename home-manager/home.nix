@@ -21,6 +21,7 @@
 
   home.packages = with pkgs; [
   neovim
+  neovide
   ripgrep
   fd
   fzf
@@ -35,6 +36,7 @@
   github-cli
   curl
   wget
+  vscode
   zsh
   fish
   mpv
@@ -46,16 +48,30 @@
   btop
   pnpm
   lazygit
+  topgrade
   tree-sitter
   tree
   luarocks
   zoxide
   gnumake
   fastfetch
+  filezilla
   yazi
   zip
+  nixd
   unzip
   unrar
+  davinci-resolve  
+  thunderbird
+  bottles
+  steam
+  discord
+  warehouse
+  python3Packages.pygobject3
+  gtk3
+  xonotic
+  obs-studio
+  handbrake
   ];
 
 imports = [
