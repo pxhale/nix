@@ -84,7 +84,7 @@
   reaper
   qpwgraph
   emacs
-  element
+  element-desktop
   fsearch
   libreoffice
   onlyoffice-desktopeditors
