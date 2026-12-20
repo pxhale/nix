@@ -20,47 +20,46 @@
   # environment.
 
   home.packages = with pkgs; [
-    kdePackages.kate
-    neovim
-    firefox
-    brave
-    ripgrep
-    fd
-    fzf
-    bat
-    kitty
-    ani-cli
-    git
-    github-cli
-    ethtool
-    curl
-    wget
-    zsh
-    vscode
-    zsh-autocomplete
-    zsh-autosuggestions
-    zsh-syntax-highlighting
-    fish
-    mpv
-    ffmpeg
-    yt-dlp
-    python3
-    nodejs_latest
-    tmux
-    btop
-    pnpm
-    lazygit
-    tree-sitter
-    tree
-    luarocks
-    zoxide
-    gnumake
-    fastfetch
-    yazi
-    zip
-    unzip
-    unrar
-    ntfs3g
+  neovim
+  ripgrep
+  fd
+  fzf
+  bat
+  firefox
+  brave
+  ani-cli
+  kitty
+  ethtool
+  ntfs3g
+  git
+  github-cli
+  curl
+  wget
+  zsh
+  fish
+  mpv
+  ffmpeg
+  yt-dlp
+  python3
+  nodejs_latest
+  tmux
+  btop
+  pnpm
+  lazygit
+  tree-sitter
+  tree
+  luarocks
+  zoxide
+  gnumake
+  fastfetch
+  yazi
+  zip
+  unzip
+  unrar
+  ];
+
+imports = [
+    ./modules/zsh.nix
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
@@ -96,6 +95,9 @@
   #
   home.sessionVariables = {
     EDITOR = "nvim";
+    VISUAL = "nvim";
+    MANPAGER = "nvim +Man!";
+    FZF_COMPLETION_DIR_OPTS = "--walker dir,follow,hidden";
   };
 
   # Let Home Manager install and manage itself.
