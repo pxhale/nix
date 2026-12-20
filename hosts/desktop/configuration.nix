@@ -84,7 +84,7 @@
   users.users."phoenix" = {
     isNormalUser = true;
     description = "Phoenix Hale";
-    shell = pkgs.fish;
+    shell = pkgs.zsh;
     extraGroups = [ "networkmanager" "wheel" ];
   };
 
@@ -136,12 +136,52 @@
     nerd-fonts.meslo-lg        # Replaces meslo-lgs-nf
   ];
 
+  # # Nvidia
+  # services.xserver.videoDrivers = [ "nvidia" ];
+  # hardware.nvidia.open = true;
 
+  # Enable shells
   programs.zsh.enable = true;
   programs.fish.enable = true;
 
   # Enable Flakes & nix CLI
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+  # Flatpak
+  services.flatpak.enable = true;
+
+  # Tailscale
+  services.tailscale = {
+    enable = true;
+    extraSetFlags = [ "--exit-node-allow-lan-access=true" ];
+  };
+
+  # # Syncthing
+  #   services.syncthing = {
+  #     enable = true;
+  #     user = "phoenix";
+  #     group = "users";
+  #     dataDir = "/home/phoenix/Sync";
+  #     configDir = "/home/phoenix/.config/syncthing";
+  #     openDefaultPorts = true;
+  #     guiAddress = "0.0.0.0:8384";
+  
+  #     settings = {
+  #       devices = {
+  #         "iPhone 11 Pro Max" = {
+  #           id = "xxxxxxxxxxxxxx";
+  #         };
+  #       };
+  
+  #       folders = {
+  #         "Obsidian Vault" = {
+  #           path = "/home/phoenix/Documents/obsidian-vault";
+  #           devices = [ "iPhone 11 Pro Max" ];
+  #           type = "sendreceive";
+  #         };
+  #       };
+  #     };
+  #   };
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];

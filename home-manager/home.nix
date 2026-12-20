@@ -72,10 +72,12 @@
   xonotic
   obs-studio
   handbrake
+  mission-center
   ];
 
 imports = [
     ./modules/zsh.nix
+    ./modules/git.nix
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
