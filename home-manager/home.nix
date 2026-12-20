@@ -79,7 +79,7 @@
   gparted
   bleachbit
   anki
-  audacity
+  audacity_3
   qjackctl
   reaper
   qpwgraph
