@@ -28,6 +28,7 @@
   bat
   firefox
   brave
+  obsidian
   ani-cli
   kitty
   ethtool
@@ -38,6 +39,7 @@
   wget
   vscode
   zsh
+  wl-clipboard
   fish
   mpv
   ffmpeg
@@ -66,7 +68,6 @@
   bottles
   steam
   discord
-  warehouse
   python3Packages.pygobject3
   gtk3
   xonotic
@@ -75,6 +76,24 @@
   mission-center
   syncthingtray
   trayscale
+  gparted
+  bleachbit
+  anki
+  audacity
+  qjackctl
+  reaper
+  qpwgraph
+  emacs
+  element
+  fsearch
+  libreoffice
+  onlyoffice-desktopeditors
+  opencode
+  prismlauncher
+  qbittorrent
+  sublime-merge
+  zed-editor
+  zapzap
   ];
 
 imports = [
