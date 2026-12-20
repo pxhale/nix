@@ -63,14 +63,16 @@ activated together; **do not run `home-manager switch` separately on NixOS**.
 
    ```bash
    git clone https://github.com/pxhale/nix.git ~/nix
-   cd ~/nix && sudo cp --parents \
+   cd ~/nix && sudo cp -r --parents \
      flake.nix \
      hosts/desktop/configuration.nix \
      home-manager/home.nix \
+     home-manager/modules \
      /etc/nixos/
    ```
 
-   The files should be at these paths:
+   The files should be at these paths. The `modules/` directory is copied
+   recursively, so future modules are included automatically.
 
    ```text
    /etc/nixos/
@@ -78,7 +80,10 @@ activated together; **do not run `home-manager switch` separately on NixOS**.
    ├── flake.lock                              # created on first flake command
    ├── hardware-configuration.nix              # generated on this machine
    ├── hosts/desktop/configuration.nix         # NixOS system settings
-   └── home-manager/home.nix                   # shared Home Manager profile
+   └── home-manager/
+       ├── home.nix                             # shared Home Manager profile
+       └── modules/
+           └── zsh.nix                          # imported Zsh settings
    ```
 
    The root `flake.nix` imports `hosts/desktop/configuration.nix` and
