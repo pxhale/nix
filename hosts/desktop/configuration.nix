@@ -140,6 +140,15 @@
   # services.xserver.videoDrivers = [ "nvidia" ];
   # hardware.nvidia.open = true;
 
+  # AppImage
+  programs.appimage = {
+  enable = true;
+  binfmt = true;
+  };
+
+  # Enable Nix-LD
+  programs.nix-ld.enable = true;
+
   # Enable shells
   programs.zsh.enable = true;
   programs.fish.enable = true;
