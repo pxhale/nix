@@ -73,6 +73,8 @@
   obs-studio
   handbrake
   mission-center
+  syncthingtray
+  trayscale
   ];
 
 imports = [
