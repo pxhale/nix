@@ -19,37 +19,48 @@
   # The home.packages option allows you to install Nix packages into your
   # environment.
 
-  nixpkgs.config.allowUnfree = true;
-
   home.packages = with pkgs; [
-  neovim
-  ripgrep
-  fd
-  fzf
-  bat
-  git
-  github-cli
-  curl
-  wget
-  zsh
-  fish
-  yt-dlp
-  python3
-  nodejs_latest
-  tmux
-  btop
-  pnpm
-  lazygit
-  tree-sitter
-  tree
-  luarocks
-  zoxide
-  gnumake
-  fastfetch
-  yazi
-  zip
-  unzip
-  unrar
+    kdePackages.kate
+    neovim
+    firefox
+    brave
+    ripgrep
+    fd
+    fzf
+    bat
+    kitty
+    ani-cli
+    git
+    github-cli
+    ethtool
+    curl
+    wget
+    zsh
+    vscode
+    zsh-autocomplete
+    zsh-autosuggestions
+    zsh-syntax-highlighting
+    fish
+    mpv
+    ffmpeg
+    yt-dlp
+    python3
+    nodejs_latest
+    tmux
+    btop
+    pnpm
+    lazygit
+    tree-sitter
+    tree
+    luarocks
+    zoxide
+    gnumake
+    fastfetch
+    yazi
+    zip
+    unzip
+    unrar
+    ntfs3g
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
