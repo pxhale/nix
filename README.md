@@ -56,9 +56,9 @@ activated together; **do not run `home-manager switch` separately on NixOS**.
    ```
 
    This repository also sets these features for subsequent rebuilds.
+
 3. Clone this repository as a temporary source, then copy only the files used
-   by the NixOS flake into `/etc/nixos`. This copies files; it does not create
-   symlinks or copy the repository's `.git` directory. Leave the generated
+   by the NixOS flake into `/etc/nixos`. Leave the generated
    `hardware-configuration.nix` in `/etc/nixos` untouched.
 
    ```bash
@@ -90,11 +90,12 @@ activated together; **do not run `home-manager switch` separately on NixOS**.
 4. Apply the system and Home Manager configuration together:
 
    ```bash
+   # Use this same command for the initial setup and every later update.
    sudo nixos-rebuild switch --flake /etc/nixos#rtx-nixos
    ```
 
-That rebuild command is the single activation command for both the system and
-Home Manager. Once the files have been copied to `/etc/nixos`, the temporary
+That rebuild command activates both the system and Home Manager. Once the
+files have been copied to `/etc/nixos`, the temporary
 `~/nix` clone is no longer needed and can be removed; rebuilds use only files
 under `/etc/nixos`. Edit those installed files directly for later changes. On a
 new machine, review `hosts/desktop/configuration.nix` first: it assumes the
