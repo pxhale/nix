@@ -156,32 +156,16 @@
     extraSetFlags = [ "--exit-node-allow-lan-access=true" ];
   };
 
-  # # Syncthing
-  #   services.syncthing = {
-  #     enable = true;
-  #     user = "phoenix";
-  #     group = "users";
-  #     dataDir = "/home/phoenix/Sync";
-  #     configDir = "/home/phoenix/.config/syncthing";
-  #     openDefaultPorts = true;
-  #     guiAddress = "0.0.0.0:8384";
-  
-  #     settings = {
-  #       devices = {
-  #         "iPhone 11 Pro Max" = {
-  #           id = "xxxxxxxxxxxxxx";
-  #         };
-  #       };
-  
-  #       folders = {
-  #         "Obsidian Vault" = {
-  #           path = "/home/phoenix/Documents/obsidian-vault";
-  #           devices = [ "iPhone 11 Pro Max" ];
-  #           type = "sendreceive";
-  #         };
-  #       };
-  #     };
-  #   };
+  #  # Syncthing
+  #    services.syncthing = {
+  #      enable = true;
+  #      user = "phoenix";
+  #      group = "users";
+  #      dataDir = "/home/phoenix/Sync";
+  #      configDir = "/home/phoenix/.config/syncthing";
+  #      openDefaultPorts = true;
+  #      guiAddress = "0.0.0.0:8384";
+  #    };
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
