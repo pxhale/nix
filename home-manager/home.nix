@@ -75,6 +75,7 @@
   obs-studio
   handbrake
   mission-center
+  meld
   syncthingtray
   trayscale
   gparted
