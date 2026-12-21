@@ -45,8 +45,10 @@
   ffmpeg
   yt-dlp
   python3
+  rustup
   nodejs_latest
   tmux
+  tmux-sessionizer
   btop
   pnpm
   lazygit
@@ -66,7 +68,6 @@
   davinci-resolve  
   thunderbird
   bottles
-  steam
   discord
   python3Packages.pygobject3
   gtk3
@@ -85,7 +86,6 @@
   qpwgraph
   emacs
   element-desktop
-  fsearch
   libreoffice
   onlyoffice-desktopeditors
   opencode
