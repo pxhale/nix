@@ -17,7 +17,7 @@
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
-  networking.hostName = "rtx-nixos"; # Define your hostname.
+  networking.hostName = "rtx"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
   # Configure network proxy if necessary
@@ -136,18 +136,12 @@
     nerd-fonts.meslo-lg        # Replaces meslo-lgs-nf
   ];
 
-  # # Nvidia
-  # services.xserver.videoDrivers = [ "nvidia" ];
-  # hardware.nvidia.open = true;
+  # Enable WoL on enp42s0
+  networking.interfaces.enp42s0.wakeOnLan.enable = true;
 
-  # AppImage
-  programs.appimage = {
-  enable = true;
-  binfmt = true;
-  };
-
-  # Enable Nix-LD
-  programs.nix-ld.enable = true;
+  # Nvidia
+  services.xserver.videoDrivers = [ "nvidia" ];
+  hardware.nvidia.open = true;
 
   # Enable shells
   programs.zsh.enable = true;
@@ -165,16 +159,25 @@
     extraSetFlags = [ "--exit-node-allow-lan-access=true" ];
   };
 
-  #  # Syncthing
-  #    services.syncthing = {
-  #      enable = true;
-  #      user = "phoenix";
-  #      group = "users";
-  #      dataDir = "/home/phoenix/Sync";
-  #      configDir = "/home/phoenix/.config/syncthing";
-  #      openDefaultPorts = true;
-  #      guiAddress = "0.0.0.0:8384";
-  #    };
+  # Syncthing
+    services.syncthing = {
+      enable = true;
+      user = "phoenix";
+      group = "users";
+      dataDir = "/home/phoenix/Sync";
+      configDir = "/home/phoenix/.config/syncthing";
+      openDefaultPorts = true;
+      guiAddress = "0.0.0.0:8384";
+    };
+  
+  # Appimage
+  programs.appimage = {
+  enable = true;
+  binfmt = true;
+};
+
+  # Enable Nix-LD
+  programs.nix-ld.enable = true;
 
   # Steam
   programs.steam = {
