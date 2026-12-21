@@ -176,6 +176,12 @@
   #      guiAddress = "0.0.0.0:8384";
   #    };
 
+  # Steam
+  programs.steam = {
+  enable = true;
+  extraCompatPackages = [ pkgs.proton-ge-bin ];
+  };
+
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
   # networking.firewall.allowedUDPPorts = [ ... ];
