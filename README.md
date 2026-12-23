@@ -110,14 +110,14 @@ setup. NixOS and Home Manager are rebuilt and activated together; **do not run
 
    ```bash
    # Use this same command for the initial setup and every later update.
-   sudo nixos-rebuild switch --flake /etc/nixos#rtx-nixos
+   sudo nixos-rebuild switch --flake /etc/nixos#rtx
    ```
 
 That rebuild command activates both the system and Home Manager. Once the
 files have been copied to `/etc/nixos`, the temporary
 `~/nix` clone is no longer needed and can be removed; rebuilds use only files
 under `/etc/nixos`. Edit `/etc/nixos/configuration.nix` directly for later
-system changes. The configuration assumes the `phoenix` user and `rtx-nixos`
+system changes. The configuration assumes the `phoenix` user and `rtx`
 configuration name. NVIDIA drivers and Wake-on-LAN are not enabled by default;
 configure them for a machine that needs them.
 

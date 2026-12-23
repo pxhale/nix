@@ -11,7 +11,7 @@
   };
 
   outputs = { nixpkgs, home-manager, ... }: {
-    nixosConfigurations.rtx-nixos = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.rtx = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
         ./configuration.nix
