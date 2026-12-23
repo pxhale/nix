@@ -67,7 +67,7 @@
   unrar
   davinci-resolve  
   thunderbird
-  bottles
+  (bottles.override { removeWarningPopup = true; })
   discord
   python3Packages.pygobject3
   gtk3
